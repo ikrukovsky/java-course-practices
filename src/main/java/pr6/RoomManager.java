@@ -1,5 +1,6 @@
 package pr6;
 
+import java.io.BufferedWriter;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -49,11 +50,13 @@ public class RoomManager {
 
   private void log(String message) throws IOException {
     String line = LocalDateTime.now() + " | " + message + System.lineSeparator();
-    Files.writeString(
-        logPath,
-        line,
-        StandardCharsets.UTF_8,
-        StandardOpenOption.CREATE,
-        StandardOpenOption.APPEND);
+    try (BufferedWriter writer =
+        Files.newBufferedWriter(
+            logPath,
+            StandardCharsets.UTF_8,
+            StandardOpenOption.CREATE,
+            StandardOpenOption.APPEND)) {
+      writer.write(line);
+    }
   }
 }

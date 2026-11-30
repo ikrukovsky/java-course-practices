@@ -10,16 +10,16 @@ public class Light extends Sensor implements Readable, Calibratable {
 
   @Override
   public double calibratedValue() {
-    return calibrate(getRawValue());
+    return calibrate(rawValue);
   }
 
   @Override
   public double calibrate(double rawValue) {
-    return rawValue * (1.0 + getCalibrationParameter() / 100.0);
+    return rawValue * (1.0 + calibrationParameter / 100.0);
   }
 
   @Override
   public String read() {
-    return String.format(Locale.ROOT, "%s: %.2f лк", getId(), calibratedValue());
+    return String.format(Locale.ROOT, "%s: %.2f лк", id, calibratedValue());
   }
 }

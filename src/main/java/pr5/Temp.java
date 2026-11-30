@@ -10,16 +10,16 @@ public class Temp extends Sensor implements Readable, Calibratable {
 
   @Override
   public double calibratedValue() {
-    return calibrate(getRawValue());
+    return calibrate(rawValue);
   }
 
   @Override
   public double calibrate(double rawValue) {
-    return rawValue + getCalibrationParameter();
+    return rawValue + calibrationParameter;
   }
 
   @Override
   public String read() {
-    return String.format(Locale.ROOT, "%s: %.2f °C", getId(), calibratedValue());
+    return String.format(Locale.ROOT, "%s: %.2f °C", id, calibratedValue());
   }
 }

@@ -2,10 +2,10 @@ package pr5;
 
 /** Общая модель датчика. */
 public abstract class Sensor {
-  private final String id;
-  private final String location;
-  private final double rawValue;
-  private final double calibrationParameter;
+  protected final String id;
+  protected final String location;
+  protected final double rawValue;
+  protected final double calibrationParameter;
 
   protected Sensor(String id, String location, double rawValue, double calibrationParameter) {
     if (id == null || id.isBlank()) {
