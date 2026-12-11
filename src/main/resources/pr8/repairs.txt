@@ -1,0 +1,13 @@
+# id;model;cost;done(0/1)
+1;Canon iR2520;3500;1
+2;HP LaserJet Pro;4200;0
+3;Canon iR2520;7800;1
+4;Epson L3150;2600;0
+5;HP LaserJet Pro;9100;1
+6;Brother DCP-L2540;5400;0
+7;Epson L3150;6300;1
+8;Canon iR2520;12000;0
+9;Brother DCP-L2540;4800;1
+10;HP LaserJet Pro;7200;0
+11;Xerox Phaser 3020;3100;1
+12;Epson L3150;8500;0
