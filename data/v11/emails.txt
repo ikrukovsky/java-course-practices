@@ -1,0 +1,10 @@
+ivan.petrov@example.com
+anna@example.org
+not-an-email
+support@company
+hello.world@mail.ru
+user.name@domain.net
+plain text without address
+@missing-name.com
+no-domain@.com
+student11@university.edu
